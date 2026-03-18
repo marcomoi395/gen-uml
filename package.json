@@ -1,0 +1,20 @@
+{
+  "name": "plantuml-md",
+  "version": "1.0.0",
+  "description": "Extract PlantUML and Mermaid diagrams from Markdown files and generate PNG images",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "gen-uml": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "commander": "^14.0.3",
+    "plantuml-encoder": "^1.4.0"
+  }
+}
